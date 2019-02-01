@@ -8,4 +8,4 @@
 
 | store | action               | params     |
 | ----- | -------------------- | ---------- |
-| user  | user_register        | hashed_password(string) |
+| user  | user_register        | hashed_password(string), mnemonic(string) |
