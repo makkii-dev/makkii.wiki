@@ -3,7 +3,7 @@
       |-->unsigned
             |-->login                        ---------->|
             |-->register                                |  
-                  |-->index                     |       |
+                  |-->index                             |
                         |-->mnemonic         ------>|   |
            |--> recovery                            |   |
                  |-->index     <--|          -->|   |   |
