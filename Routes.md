@@ -25,21 +25,3 @@
 |                 |                            | signed_dapps_launch             | 
 |                 | signed_odex(incomplete)    |                                 | 
 
-
-
-
-
-```
-|-->splash
-      |-->unsigned
-            |-->login                        ---------->|
-            |-->register                                |  
-                  |-->index                             |
-                        |-->mnemonic         ------>|   |
-           |--> recovery                            |   |
-                 |-->index     <--|          -->|   |   |
-                       |-->scan-->|             |   |   |
-      |-->signed                                |   |   |
-              |-->Vault<------------------------|<--|<--|
-```
-
