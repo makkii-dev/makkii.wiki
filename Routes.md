@@ -8,9 +8,9 @@
 |                 | unsigned_register          |                                 |
 |                 | unsigned_recovery_mnemonic |                                 |
 | signed          | signed_vault(default)      | signed_vault(default)           |
-|                 |                            | signed_vault_import_hdwallet    | 
-|                 |                            | signed_vault_import_ledger      | 
+|                 |                            | signed_vault_import_list        | 
 |                 |                            | signed_vault_import_private_key | 
+|                 |                            | signed_vault_transaction_history|
 |                 |                            | signed_vault_account            |
 |                 |                            | signed_vault_send               |
 |                 |                            | signed_vault_receive            |
