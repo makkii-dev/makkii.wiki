@@ -21,7 +21,7 @@ contractInstance.methods.functionName(param..).call({}).then((res)=>{
   console.log(res)
 })
 ```
-### Contract Send Function
+#### Contract Send Function
 ```js
 aionweb3.eth.sendTransaction({
    from: aionweb3.eth.accounts.toString(), //required
