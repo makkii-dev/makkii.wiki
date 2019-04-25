@@ -6,8 +6,10 @@ We're handling the following functions as promises :
 * send
 * getAccounts  
 
-Use aionweb3 the same way as web3, You can refer to this [tutorial](https://github.com/aionnetwork/aion_web3/wiki) to use it.
-
+Use aionweb3 the same way as web3, You can refer to this [tutorial](https://github.com/aionnetwork/aion_web3/wiki) to use it.  
+## Note
+In makkii, aionweb3.eth.sendTransaction only return a ```Promise```, It's not support function ```.on``` or ```.once```
+and we also don't support such ```contract.methods.func().send()```, please use ```eth.sendTransction()``` instead;
 # Example 
 ####  Initializing Contract Instance
 ```js
